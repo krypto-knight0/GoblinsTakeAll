@@ -1,0 +1,9 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://ui/portraits.png" id="1"]
+
+[resource]
+atlas = ExtResource("1")
+region = Rect2(36, 627, 249, 305)
+margin = Rect2(28, 0, 56, 0)
+filter_clip = true

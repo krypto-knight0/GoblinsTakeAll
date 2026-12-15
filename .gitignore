@@ -1,0 +1,5 @@
+.godot/
+*.tmp
+export_credentials.cfg
+web/
+Goblins-Take-All-web.zip
